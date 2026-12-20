@@ -43,7 +43,7 @@ def main():
             decrypted = decrypt(fernet, encrypted)
             print(f"Decrypted: {decrypted}")
             New_file = filename.split(sep=".")[0] + "Decrypted.txt"
-            with open(New_File, "w") as file:
+            with open(New_file, "w") as file:
                 file.write(decrypted)
             print(f"Decrypted message has been saved to {New_file}")
     
